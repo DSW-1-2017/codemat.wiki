@@ -27,15 +27,15 @@
 
      4.4 [Variação de Custo (CV)](#44-variacao-custo)
 
-A Variação do Custo (Cost Variance ou CV) representa a variação entre o valor agregado e o custo real. Dessa forma, é definido como a diferença entre o Valor Agregado (EV) e o Custo Real (AC).
+	A Variação do Custo (Cost Variance ou CV) representa a variação entre o valor agregado e o custo real. Dessa forma, é definido como a diferença entre o Valor Agregado (EV) e o Custo Real (AC).
 
-					_ CV = EV - AC _
+					 _CV = EV - AC_
 
      4.5 [Variação do Prazo (SV)](#45-variacao-prazo)
 
-A Variação do Prazo representa a variação entre o valor agregado e o valor planejado, ou seja, entre o que foi planejado e o que foi realmente executado. Dessa forma, é definido como a diferença entre o Valor Agregado (EV) e o Valor Planejado (PV).
+	A Variação do Prazo representa a variação entre o valor agregado e o valor planejado, ou seja, entre o que foi planejado e o que foi realmente executado. Dessa forma, é definido como a diferença entre o Valor Agregado (EV) e o Valor Planejado (PV).
 
-					_ SV = EV - PV _
+					_SV = EV - PV_
 
 5. [Índices de Desempenho](#5-desempenho)
 
