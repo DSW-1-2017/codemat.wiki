@@ -49,6 +49,16 @@ O tempo estimado de trabalho para cada componente da equipe de desenvolvimento �
 
 ### 3. Sprints
 
+Levando em conta o custo de cada componente da equipe de desenvolvimento, foi definido que cada _sprint_ possuirá valor fixo, tendo o seu custo definido pelo custo da equipe (contendo 8 integrantes) e do _Scrum Master_. 
+
+Assim, o custo está sendo definido como: 
+
+	Equipe de desenvolvimento: 7 (horas) * 26,04 (custo por hora) * 8 (Equipe de Desenvolvimento)
+
+	Scrum Master: 5 (horas) * 26,04 (custo por hora) * 1 (Scrum Master)
+
+Totalizando R$1588,44 por cada _sprint_ semanal.
+
 ### 4. Métricas
 
 #### 4.1 Valor Planejado (PV)
