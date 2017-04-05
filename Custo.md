@@ -6,7 +6,7 @@
 
 1. [Introdução](#1-introdução)
 
-2. [Definições de Custos](#2-definicao)
+2. [Definições de Custos](#2-definições-de-custos)
 
 3. [Sprints](#3-sprints)
 
