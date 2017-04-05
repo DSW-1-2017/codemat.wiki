@@ -16,9 +16,9 @@
 
 6. [Custos](#6-custos)
 
-     6.1 [Estimativa Inicial de Custos](#61-estimativa-inicial-custos)
+     6.1 [Estimativa Inicial de Custos](#6.1-estimativa-inicial-custos)
 
-     6.2 [Acompanhamento dos Custos](#62-acompanhamento-custos)
+     6.2 [Acompanhamento dos Custos](#6.2-acompanhamento-custos)
 
 ***
 
