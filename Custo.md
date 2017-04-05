@@ -41,6 +41,12 @@
 
 ### 2. Definições de Custos
 
+Os custos no projeto englobam apenas os gastos com a equipe de desenvolvimento e _Scrum Master_, tendo em vista que locações, acesso a Internet e similares, são fornecidos pela Universidade.
+
+Conforme o relatório de gestão da UnB [1], de 2016, o custo médio, por hora, de um aluno de Engenharia de Software é de R$26,04.
+
+O tempo estimado de trabalho para cada componente da equipe de desenvolvimento é de 7 horas semanais, sendo uma hora por dia da semana e duas aos sábados. E para o _Scrum Master_ a estimativa é de 5 horas semanais, sendo elas distribuídas ao longo da semana.
+
 ### 3. Sprints
 
 ### 4. Métricas
@@ -90,3 +96,8 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 #### 6.1 Estimativa Inicial de Custos
 
 #### 6.2 Acompanhamento dos Custos
+
+
+Referências
+
+[1] http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675
