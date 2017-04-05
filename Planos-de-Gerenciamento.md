@@ -7,3 +7,4 @@
 * [[Tempo]]
 * [[Configuração de software]]
 * [[Verificação e Validação]]
+* [[Custo]]
