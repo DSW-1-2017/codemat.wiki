@@ -76,11 +76,13 @@ A Variação do Prazo representa a variação entre o valor agregado e o valor p
 #### 5.1 Índice de Desempenho de Custo (CPI)
 O Índice de Desempenho de Custo representa o quanto de retorno estamos atingindo para cada unidade de dinheiro investida no projeto. Um valor maior que 1 é favorável.
 O Índice de Desempenho de Custo (Cost Performance Index ou CPI) é calculado pela razão entre o Valor Agregado (EV) e o Custo Real (AC).
+
 	CPI = EV / AC
 
 #### 5.2 Índice de Desempenho de Prazo (SPI)
 O Índice de Desempenho de Prazo representa quantos porcento (%) progredimos com relação ao planejado. Um valor maior que 1 é favorável.
 O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculado pela razão entre o Valor Agregado (EV) e o Custo Planejado (AC).
+
 	CPI = EV / PV
 
 ### 6. Custos
