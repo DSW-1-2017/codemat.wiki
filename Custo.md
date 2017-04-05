@@ -29,17 +29,20 @@
 
 	A Variação do Custo (Cost Variance ou CV) representa a variação entre o valor agregado e o custo real. Dessa forma, é definido como a diferença entre o Valor Agregado (EV) e o Custo Real (AC).
 
-					 _CV = EV - AC_
+					 CV = EV - AC
 
      4.5 [Variação do Prazo (SV)](#45-variacao-prazo)
 
 	A Variação do Prazo representa a variação entre o valor agregado e o valor planejado, ou seja, entre o que foi planejado e o que foi realmente executado. Dessa forma, é definido como a diferença entre o Valor Agregado (EV) e o Valor Planejado (PV).
 
-					_SV = EV - PV_
+					SV = EV - PV
 
 5. [Índices de Desempenho](#5-desempenho)
 
      5.1 [Índice de Desempenho de Custo (CPI)](#51-variacao-custo)
+
+	O Índice de Desempenho de Custo (Cost Performance Index ou CPI) é calculado pela razão entre o Valor Agregado (EV) e o Custo Real (AC).
+					CPI = EV / AC
 
      5.2 [Índice de Desempenho de Prazo (SPI)](#52-variacao-prazo)
 
