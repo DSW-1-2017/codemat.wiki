@@ -32,4 +32,4 @@ Visando dinamizar a forma como a interação entre o _software_ e os usuários o
 
 * _Controller_: Realiza operações ou manipulações nos dados/informações interagindo com a _Model_ e interpretando os eventos realizados na _View_. Dessa maneira, essa camada é responsável por fazer a interação entre o usuário e o sistema.
 
-[[images/arquitetura-websocket.jpg]]
+[[images/arquitetura-websocket.png]]
