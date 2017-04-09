@@ -5,6 +5,7 @@
 
 ## Equipe do projeto
 | Nome | Github |
+| ----- | ----- |
 | Alexandre | |
 | Eliseu| @eliseuegewarth |
 | Henrique | @hlopes13 |
