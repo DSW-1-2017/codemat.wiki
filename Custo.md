@@ -1,6 +1,13 @@
 ## Plano de Gerenciamento de Custo
 ***
 
+## Histórico de versão
+
+Data|Versão|Responsável|Descrição
+----|------|----------|---------
+03/04|1.0|Leonardo e Alexandre |Criação da estrutura inicial do documento,métricas e indices de desempenho.
+09/04|2.0|Henrique |Melhorias e Estimativas inicias completas
+
 ## Sumário
 
 
@@ -104,6 +111,14 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 ### 6. Custos
 
 #### 6.1 Estimativa Inicial de Custos
+
+| Recursos | Preço Unitário | Quantidade | Preço total |
+| ----- | ----- | ------ | ------ |
+| Membro | - | - | - |
+| Equipamentos| - | - | - |
+| Equipamentos| - | - | - |
+| Plano de Internet Banda Larga	| - | - | - |
+| Custo total estimado| - | - | - |
 
 #### 6.2 Acompanhamento dos Custos
 
