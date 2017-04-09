@@ -5,8 +5,10 @@
 
 Data|Versão|Responsável|Descrição
 ----|------|----------|---------
-03/04|1.0|Leonardo e Alexandre |Criação da estrutura inicial do documento,métricas e indices de desempenho.
-09/04|2.0|Henrique |Melhorias e Estimativas inicias completas
+03/04 | 1.0 | Leonardo e Alexandre | Criação da estrutura inicial do documento,métricas e indices de desempenho
+06/04 | 2.0 | Henrique | Melhorias e Estimativas inicias completas 
+08/04 | 2.1 | Henrique | Correções e revisão
+
 
 ## Sumário
 
@@ -112,13 +114,18 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 
 #### 6.1 Estimativa Inicial de Custos
 
+- A data de início do projeto foi definido como sendo no dia 20 de Março de 2017, e a data final no dia 19 de Junho de 2017, completando 13 semanas de projeto
+- Como citado na [seção 3.0](#3-sprints), o custo por hora de um membro de engenharia de software é de 26,04
+- O custo médio de um equipamento necessário para uma boa realização do trabalho foi estimado como sendo R$ 1.800,00
+- Para calcular o Plano Internet de Banda Larga, foi levado em consideração um levantamento de algumas opções de 10 MB
+
 | Recursos | Preço Unitário | Quantidade | Preço total |
 | ----- | ----- | ------ | ------ |
-| Membro | - | - | - |
-| Equipamentos| - | - | - |
-| Equipamentos| - | - | - |
-| Plano de Internet Banda Larga	| - | - | - |
-| Custo total estimado| - | - | - |
+| Dev | R$ 182,28 | 7 devs durante 13 semanas | R$ 16.587,48 |
+| Scrum Master | R$ 130,2 | 13 semanas | R$1.692,60 |
+| Equipamentos| R$ 1.800,00 | 8 | 14.400,00 |
+| Plano de Internet Banda Larga	| R$ 54,99 | 1 por 3 meses | R$ 164,97 |
+| Custo total estimado| - | - | R$ 18.382,05 |
 
 #### 6.2 Acompanhamento dos Custos
 
