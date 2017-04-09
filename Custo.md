@@ -125,7 +125,7 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 | Scrum Master | R$ 130,2 | 13 semanas | R$1.692,60 |
 | Equipamentos| R$ 1.800,00 | 8 | 14.400,00 |
 | Plano de Internet Banda Larga	| R$ 54,99 | 1 por 3 meses | R$ 164,97 |
-| Custo total estimado| - | - | R$ 18.382,05 |
+| *Custo total estimado*| - | - | R$ 32.782,05 |
 
 #### 6.2 Acompanhamento dos Custos
 
