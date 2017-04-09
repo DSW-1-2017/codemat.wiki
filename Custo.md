@@ -6,7 +6,7 @@
 Data|Versão|Responsável|Descrição
 ----|------|----------|---------
 03/04 | 1.0 | Leonardo e Alexandre | Criação da estrutura inicial do documento,métricas e indices de desempenho
-06/04 | 2.0 | Henrique | Melhorias e Estimativas inicias completas 
+06/04 | 2.0 | Henrique | Melhorias e estimativas inicias completas 
 08/04 | 2.1 | Henrique | Correções e revisão
 
 
@@ -79,7 +79,6 @@ O valor planejado é uma estimativa de quanto será gasto em determinado interva
 O Custo Real (Actual Cost ou AC) está relacionado aos gastos envolvidos efetivamente no projeto. No caso da análise de custos relacionados aos recursos humanos, ele é igual ao tempo gasto pelos integrantes multiplicado pelo preço da hora de cada um.
 
 
-
 #### 4.3 Valor Agregado (EV)
 
 O valor agregado (Earned Value ou EV), representa o valor do trabalho desenvolvido, ou seja, o quanto o que foi feito agrega de valor para a entrega. Ao analisar os custos de recursos humanos, podemos calcular esse custo como uma multiplicação das horas planejadas pela porcentagem (representada de 0 a 1) de conclusão de cada atividade.
@@ -120,12 +119,12 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 - Para calcular o Plano Internet de Banda Larga, foi levado em consideração um levantamento de algumas opções de 10 MB
 
 | Recursos | Preço Unitário | Quantidade | Preço total |
-| ----- | ----- | ------ | ------ |
+| ----- | ----- | ------ | -------- |
 | Dev | R$ 182,28 | 7 devs durante 13 semanas | R$ 16.587,48 |
-| Scrum Master | R$ 130,2 | 13 semanas | R$1.692,60 |
-| Equipamentos| R$ 1.800,00 | 8 | 14.400,00 |
+| Scrum Master | R$ 130,2 | 13 semanas | R $1.692,60 |
+| Equipamentos| R$ 1.800,00 | 8 | R$ 14.400,00 |
 | Plano de Internet Banda Larga	| R$ 54,99 | 1 por 3 meses | R$ 164,97 |
-| *Custo total estimado*| - | - | R$ 32.782,05 |
+| **Custo total estimado**| - | - | R$ 32.782,05 |
 
 #### 6.2 Acompanhamento dos Custos
 
