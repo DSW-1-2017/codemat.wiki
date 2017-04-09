@@ -119,12 +119,12 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 - Para calcular o Plano Internet de Banda Larga, foi levado em consideração um levantamento de algumas opções de 10 MB
 
 | Recursos | Preço Unitário | Quantidade | Preço total |
-| ----- | ----- | ------ | -------- |
+| ----- | ----- | ------ | ---------- |
 | Dev | R$ 182,28 | 7 devs durante 13 semanas | R$ 16.587,48 |
-| Scrum Master | R$ 130,2 | 13 semanas | R $1.692,60 |
+| Scrum Master | R$ 130,2 | 13 semanas | R$ 1.692,60 |
 | Equipamentos| R$ 1.800,00 | 8 | R$ 14.400,00 |
 | Plano de Internet Banda Larga	| R$ 54,99 | 1 por 3 meses | R$ 164,97 |
-| **Custo total estimado**| - | - | R$ 32.782,05 |
+| **Custo total estimado** | - | - | R$ 32.782,05 |
 
 #### 6.2 Acompanhamento dos Custos
 
