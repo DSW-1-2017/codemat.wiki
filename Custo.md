@@ -48,7 +48,8 @@ Data|Versão|Responsável|Descrição
 
 ### 1. Introdução
 
-
+O objetivo deste plano é explicar como se dará o acompanhamento dos custos durante o projeto. 
+São detalhados os cálculos feitos, a matemática por trás deles e, no fim, são exibidas planilhas com o acompanhamento.
 
 ### 2. Definições de Custos
 
@@ -133,15 +134,15 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 
 | Sprint | Sprints Planejadas (PS) | Duração da Sprint (L) em semanas | Pontos Planejados Release (PRP) | Pontos Planejados (PP) | Porcentagem Planejada Concluída (PPC) | Valor Planejado Release (BAC) | Valor Planejado (PV) | Custo Real (AC) |
 | ----- | ----- | ------ | ------ | ----- | ----- | ----- | ------ | ------ | 
-| 0 | 2 | 2 | 154 | 99 | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
-| 1 | 2 | 2 | 154 | 55 | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
+| 0 | 2 | 2 | 154 | 99 | | R$ 6353,76 | R$ 3176,88 | R$ 3176,88 |
+| 1 | 2 | 2 | 154 | 55 | | R$ 6353,76 | R$ 3176,88 | R$ 3176,88 |
 
 #### 6.3 Valor Agregado
 
 | Sprint | Sprints Planejadas (PS) | Duração da Sprint (L) em semanas | Pontos Planejados Release (PRP) | Pontos Planejados (PP) | Porcentagem Planejada Concluída (PPC) | Valor Planejado Release (BAC) | Valor Planejado (PV) | Custo Real (AC) |
 | ----- | ----- | ------ | ------ | ----- | ----- | ----- | ------ | ------ | 
-| 0 | 2 | | 154 | | | | | | |
-| 1 | 2 | | 154 | | | | | | |
+| 0 | 2 | 2 | 154 | 99 | | R$ 6353,76 | R$ 3176,88  | R$ 3176,88 |
+| 1 | 2 | 2 | 154 | 55 | | R$ 6353,76 | R$ 3176,88  | R$ 3176,88 |
 
 Referências
 
