@@ -5,9 +5,10 @@
 
 Data|Versão|Responsável|Descrição
 ----|------|----------|---------
-03/04 | 1.0 | Leonardo e Alexandre | Criação da estrutura inicial do documento,métricas e indices de desempenho
+03/04 | 1.0 | Leonardo e Alexandre | Criação da estrutura inicial do documento, métricas e indices de desempenho
 06/04 | 2.0 | Henrique | Melhorias e estimativas inicias completas 
 08/04 | 2.1 | Henrique | Correções e revisão
+10/04 | 2.2 | Leonardo e Miguel | Ajustes e acompanhamento dos custos
 
 
 ## Sumário
@@ -46,6 +47,7 @@ Data|Versão|Responsável|Descrição
 ***
 
 ### 1. Introdução
+
 
 
 ### 2. Definições de Custos
@@ -129,14 +131,15 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 #### 6.2 Acompanhamento dos Custos
 
 
-| Sprint | Sprints Planejadas (PS) | Duração da Sprint (L) em semanas | Pontos Planejados Release (PRP) | Pontos Planejados (PP) | Porcentagem Planejada Concluída (PPC) | Valor Planejado Release (BAC) | Valor Planejado (PV) | Custo Real (AC) | Custo Sprint (SC) |
-| ----- | ----- | ------ | ------ | ----- | ----- | ----- | ------ | ------ | ----- |
-| 0 | | | | | | | | | |
-| 1 | | | | | | | | | |
-| 2 | | | | | | | | | |
-| 3 | | | | | | | | | |
-| 4 | | | | | | | | | |
-| 5 | | | | | | | | | |
+| Sprint | Sprints Planejadas (PS) | Duração da Sprint (L) em semanas | Pontos Planejados Release (PRP) | Pontos Planejados (PP) | Porcentagem Planejada Concluída (PPC) | Valor Planejado Release (BAC) | Valor Planejado (PV) | Custo Real (AC) |
+| ----- | ----- | ------ | ------ | ----- | ----- | ----- | ------ | ------ | 
+| 0 | 7 | 2 | 154 | 99 | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
+| 1 | 7 | 2 | 154 | 55 | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
+| 2 | 7 | 2 | 154 | | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
+| 3 | 7 | 2 | 154 | | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
+| 4 | 7 | 2 | 154 | | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
+| 5 | 7 | 2 | 154 | | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
+| 6 | 7 | 1 | 154 | | | R$ 32.782,05 | R$ 1588,44 | R$ 1588,44 | |
 
 
 Referências
