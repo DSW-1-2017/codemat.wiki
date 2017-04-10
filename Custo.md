@@ -139,10 +139,10 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 
 #### 6.3 Valor Agregado
 
-| Sprint | Sprints Planejadas (PS) | Duração da Sprint (L) em semanas | Pontos Planejados Release (PRP) | Pontos Planejados (PP) | Porcentagem Planejada Concluída (PPC) | Valor Planejado Release (BAC) | Valor Planejado (PV) | Custo Real (AC) |
-| ----- | ----- | ------ | ------ | ----- | ----- | ----- | ------ | ------ | 
-| 0 | 2 | 2 | 154 | 99 | | R$ 6353,76 | R$ 3176,88  | R$ 3176,88 |
-| 1 | 2 | 2 | 154 | 55 | | R$ 6353,76 | R$ 3176,88  | R$ 3176,88 |
+| Sprint | Pontos Planejados Release (PRP) | Pontos Planejados (PP) | Pontos Concluídos (PC) | Pontos Adicionados (PA) | Valor Planejado (PV) | Custo Real (AC) | Porcentagem Concluída na Sprint  (PPC) | Valor Agregado (EV) | Porcentagem Real Concluída (APC) |
+| ----- | ----- | ------ | ------ | ----- | ----- | ----- | ------ | ------ | ------ | 
+| 0 | | | | | | | | | |
+| 1 | | | | | | | | | |
 
 Referências
 
