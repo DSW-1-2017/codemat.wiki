@@ -49,3 +49,18 @@ A política de branches que será utilizada no decorrer do projeto seguirá o mo
 Assim que cada funcionalidade for completada, será aberto um pull request (feito pela equipe de desenvolvimento) da branch correspondente à funcionalidade para a branch devel, para que esta seja aprovada.
 
 O servidor de integração contínua estará funcionando em cima da branch master e devel. Ao fim de cada release, será realizado um merge da branch devel para a branch master e então será realizado o processo de integração contínua do projeto. Tanto a branch master como a devel estarão em constante atualização, para que as próximas funcionalidades a serem implementadas tenham sempre o projeto mais atualizado possível.
+
+### 4.1 Estilo
+As branchs deverão ser nomeadas de acordo com a issue e sua descrição, seguindo o formato: `issue_<numero-da-issue>_nome_descritivo`. Exemplo: `issue_02_notificação`.
+
+### 4.2 Estilo dos commits
+Os commits deverão ser feitos em inglês, referenciando a issue de trabalho e o par da dupla responsável.  
+Exemplo: 
+```
+Crating a simple user CRUD.
+
+Issue #03
+    
+Signed-off-by: Luan Guimarães <livreluan@gmail.com>
+Signed-off-by: João José <joaojose@gmail.com>
+```
