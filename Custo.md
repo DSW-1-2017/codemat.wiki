@@ -8,7 +8,7 @@ Data|Versão|Responsável|Descrição
 03/04 | 1.0 | Leonardo e Alexandre | Criação da estrutura inicial do documento, métricas e indices de desempenho
 06/04 | 2.0 | Henrique | Melhorias e estimativas inicias completas 
 08/04 | 2.1 | Henrique | Correções e revisão
-10/04 | 2.2 | Leonardo e Miguel | Ajustes e acompanhamento dos custos
+10/04 | 2.2 | Leonardo e Miguel | Ajustes gerais, acompanhamento dos custos e valor agregado
 
 
 ## Sumário
