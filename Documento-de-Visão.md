@@ -2,11 +2,11 @@
 
 ## 1.1. Finalidade
 
-Este documento tem a finalidade de estabelecer uma visão geral sobre o aplicativo XXXXXXXXX, esclarecendo suas características e necessidades.
+Este documento tem a finalidade de estabelecer uma visão geral sobre o aplicativo CodeMat, esclarecendo suas características e necessidades.
 
 ## 1.2. Escopo
 
-É possível perceber no mundo acadêmico a falta de compartilhamento de conhecimento entre alunos de graduação. Um dos principais motivos disso, é a dificuldade de associar os estudantes interessados em ensinar um assunto e estudantes interessados em aprender. Com isso em mente, o software XXXXXXXXX tem como objetivo facilitar a comunicação entre os interessados em aprender aos interessados em ensinar e, dessa forma, suprir a oferta e demanda, tornando esse processo bastante simples
+É possível perceber no mundo acadêmico a falta de compartilhamento de conhecimento entre alunos de graduação. Um dos principais motivos disso, é a dificuldade de associar os estudantes interessados em ensinar um assunto e estudantes interessados em aprender. Com isso em mente, o software CodeMat tem como objetivo facilitar a comunicação entre os interessados em aprender aos interessados em ensinar e, dessa forma, suprir a oferta e demanda, tornando esse processo bastante simples
 
 ## 1.3. Visão Geral
 
