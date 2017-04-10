@@ -133,13 +133,8 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 
 | Sprint | Sprints Planejadas (PS) | Duração da Sprint (L) em semanas | Pontos Planejados Release (PRP) | Pontos Planejados (PP) | Porcentagem Planejada Concluída (PPC) | Valor Planejado Release (BAC) | Valor Planejado (PV) | Custo Real (AC) |
 | ----- | ----- | ------ | ------ | ----- | ----- | ----- | ------ | ------ | 
-| 0 | 7 | 2 | 154 | 99 | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
-| 1 | 7 | 2 | 154 | 55 | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
-| 2 | 7 | 2 | 154 | | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
-| 3 | 7 | 2 | 154 | | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
-| 4 | 7 | 2 | 154 | | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
-| 5 | 7 | 2 | 154 | | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
-| 6 | 7 | 1 | 154 | | | R$ 32.782,05 | R$ 1588,44 | R$ 1588,44 | |
+| 0 | 2 | 2 | 154 | 99 | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
+| 1 | 2 | 2 | 154 | 55 | | R$ 32.782,05 | R$ 3176,88 | R$ 3176,88 | |
 
 #### 6.3 Valor Agregado
 
@@ -147,12 +142,6 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 | ----- | ----- | ------ | ------ | ----- | ----- | ----- | ------ | ------ | 
 | 0 | 7 | | 154 | | | | | | |
 | 1 | 7 | | 154 | | | | | | |
-| 2 | 7 | | 154 | | | | | | |
-| 3 | 7 | | 154 | | | | | | |
-| 4 | 7 | | 154 | | | | | | |
-| 5 | 7 | | 154 | | | | | | |
-| 6 | 7 | | 154 | | | | | | |
-
 
 Referências
 
