@@ -140,8 +140,8 @@ O Índice de Desempenho de Prazo (Schedule Performance Index ou SPI) é calculad
 
 | Sprint | Sprints Planejadas (PS) | Duração da Sprint (L) em semanas | Pontos Planejados Release (PRP) | Pontos Planejados (PP) | Porcentagem Planejada Concluída (PPC) | Valor Planejado Release (BAC) | Valor Planejado (PV) | Custo Real (AC) |
 | ----- | ----- | ------ | ------ | ----- | ----- | ----- | ------ | ------ | 
-| 0 | 7 | | 154 | | | | | | |
-| 1 | 7 | | 154 | | | | | | |
+| 0 | 2 | | 154 | | | | | | |
+| 1 | 2 | | 154 | | | | | | |
 
 Referências
 
