@@ -15,4 +15,6 @@ Data|Versão|Responsável|Descrição
 
 # Diagrama i*
 
+![i*](https://cloud.githubusercontent.com/assets/14116020/25597893/e105906a-2ea7-11e7-86f7-53e8d6b45b4a.png)
+
 # Referências
