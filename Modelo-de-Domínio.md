@@ -18,3 +18,5 @@ Data|Versão|Responsável|Descrição
 ![i*](https://cloud.githubusercontent.com/assets/14116020/25597893/e105906a-2ea7-11e7-86f7-53e8d6b45b4a.png)
 
 # Referências
+
+Istar Wiki. Disponível em:  <http://istar.rwth-aachen.de/tiki-view_articles.php> Acesso em 17 de abril de 2017.
