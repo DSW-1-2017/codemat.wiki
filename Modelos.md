@@ -18,6 +18,12 @@ Data|Versão|Responsável|Descrição
 
 # Diagrama i*
 
+O framework de modelagem i* (i-estrela), originalmente proposto por Yu, trata da modelagem de contextos organizacionais tomando como base os relacionamentos de dependência entre os atores participantes.
+
+O principal objetivo no i* é representar, através de modelos, os atores participantes e as dependências entre os mesmos, para que suas metas próprias sejam alcançadas, recursos sejam fornecidos, tarefas sejam realizadas e metas flexíveis sejam “razoavelmente satisfeitas”.
+
+Podemos ler suas depêndencias da seguinte forma: Ator1 depende do ator2 para atingir uma meta, ou fornecer um recurso ou realizar uma tarefa, e etc...
+
 ![i*](https://cloud.githubusercontent.com/assets/14116020/25597893/e105906a-2ea7-11e7-86f7-53e8d6b45b4a.png)
 
 # Framework NFR
