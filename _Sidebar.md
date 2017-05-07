@@ -11,6 +11,6 @@
 ## Processos
 * [[Processo de Desenvolvimento]]
 * [[Processo de Engenharia de Requisitos]]
-* [[Modelo de Domínio]]
+* [[Modelos]]
 
 ## Artefatos
