@@ -2,6 +2,7 @@ Data|Versão|Responsável|Descrição
 ----|------|----------|---------
 03/04|0.1.0|Wesley Araujo|Criação da estrutura inicial do documento, com diagrama UML.
 30/03|0.2.0|Victor Arnaud|Criação do diagrama i*.
+05/04|0.3.0|Victor Arnaud|Criação do diagrama NFR.
 
 # Diagrama UML
 [[images/arquitetura-dojo.jpg]]
@@ -17,6 +18,10 @@ Data|Versão|Responsável|Descrição
 # Diagrama i*
 
 ![i*](https://cloud.githubusercontent.com/assets/14116020/25597893/e105906a-2ea7-11e7-86f7-53e8d6b45b4a.png)
+
+# Framework NFR
+
+![nfr](https://cloud.githubusercontent.com/assets/14116020/25785494/34d23efa-3358-11e7-813e-7975d9849d56.png)
 
 # Referências
 
