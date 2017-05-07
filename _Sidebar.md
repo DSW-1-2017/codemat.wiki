@@ -12,3 +12,6 @@
 * [[Processo de Desenvolvimento]]
 * [[Processo de Engenharia de Requisitos]]
 * [[Modelos]]
+
+## Padrões 
+* [[Padrões de Projeto]]
