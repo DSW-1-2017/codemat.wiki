@@ -8,9 +8,7 @@
 * [[Product Backlog]]
 * [[Planos de gerenciamento]]
 
-## Processos
+## Processos e modelos
 * [[Processo de Desenvolvimento]]
 * [[Processo de Engenharia de Requisitos]]
 * [[Modelos]]
-
-## Artefatos
