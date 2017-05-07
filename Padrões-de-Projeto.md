@@ -1,4 +1,4 @@
-Decorator
-Factory Method
-Observer x Subscript
-Facade
+## Decorator
+## Factory Method
+## Observer x Subscript
+## Facade
