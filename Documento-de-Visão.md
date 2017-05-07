@@ -127,17 +127,39 @@ Além disso será possível monetizar ou não cada aula, selecionando um método
 | Aulas públicas e privadas | O professor poderá selecionar o tipo da aula, divulgando para todos quando é pública ou obtendo acesso apenas via link para aulas privadas |
 | Notificação de aulas de interesse | Os usuários receberão notificações sobre aulas de possível interesse dentro de uma área previamente especificada |
 
-
-
 # 5 Recursos do Produto
 
-
+| Recurso | Descrição |
+|--------------------------|---------------------|
+| Autenticação do usuário | O usuário pode cadastrar, logar e deslogar do sistema a qualquer momento |
+| Criação de Dojos | O usuário autenticado pode criar dojos kata ou randori, criar a ementa, definir o número máximo de alunos, definir o local entre outros recursos para criar um dojo |
+| Criar streams | O usuário dono do dojo pode filmar o dojo e criar streams para que usuários não presentes do dojo possa usufruir do mesmo |
+| Gerar relatorios | Ao final do dojo tendo a retrospectiva, o dono do dojo poderá gerar um relatorio do dojo ministrado |
+| Avaliações | O dono do dojo poderá avaliar o desempenho dos alunos para que possam ter criterios de entrar em proximos dojos, e os alunos podem avaliar o dojo, o desempenho do professor para que sirva de feedback para outros alunos usufruirem |
+| Sistema de busca e informação | Usuário poderão ser informados de dojos de temas especificos ou em localizações especificas e poderá fazer buscas de determinados dojos |
 
 # 6 Restrições
 
+A proposta do serviço ofertado que é abrangida nesse documento, envolve a utilização de certos recursos que necessitam de um navegador. De modo que tais recursos implicam em certas limitações do produto, estas limitações seriam:
 
+* O usuário deve dispor de um provedor de internet;
+* O usuário deve dispor de um navegador;
 
 # 7 Requisitos de Qualidade
 
+* **Arquitetura**: O sistema deve seguir a arquitetura MVC - Model-View-Controller.
 
+* **Sistema**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel.
+
+* **Qualidade**: O sistema deve seguir uma folha de estilo a ponto de o código ser legivel e de fácil manutenção, tendo como base boas práticas de programação. 
+
+* **Usabilidade**: O sistema deve ser responsivo, adaptando-se à plataforma que o usuário estiver utilizando e o design deve ser fácil de usar e aprender e seguir todos as heurísticas de usabilidade.
+
+* **Desempenho**: Por ser um sistema web o software necessita de uma conexão estável com a internet para seu funcionamento. A velocidade da internet tem impacto direto no desempenho da aplicação, sendo necessário uma velocidade suficiente para processar as informações e executar as funcionalidades do sistema.
+
+* **Suportabilidade**: O sistema será disponibilizado em formato de site, de modo que será melhor acessado através dos navegadores Google Chrome e/ou Firefox. Devido as características flexíveis apresentadas pela aplicação, o sistema será acessível também via browser no celular.
+
+* **Confiabilidade**: O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e o sistema deve apresentar uma boa percentagem de cobertura de testes.
+
+* **Padrões de projeto**: O sistema deve apresentar soluções envolvendo melhores práticas utilizando padrões de projeto, tendo um sistema flexivel a mudanças e a evolução do mesmo
 
