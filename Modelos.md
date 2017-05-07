@@ -6,8 +6,17 @@ Data|Versão|Responsável|Descrição
 05/04|0.3.1|Wesley Araujo|Modelo de Domínio refinado.
 
 # Diagrama UML
+
+#### Modelo de dominio
+
 [[images/modelo-dominio.jpg]]
-## Restrições
+
+#### Diagrama de classe
+
+Em construção...
+
+#### Restrições
+
 * Não existe apenas uma modalidade de Dojo, mas sim duas: Randori e Kata.
   * Randori: Feito em pair programming a partir de um problema dado.
   * Kata: Existe o papel do apresentador e a solução para determinado problema para que os participantes possam         acompanhar
