@@ -30,6 +30,8 @@ Podemos ler suas depêndencias da seguinte forma: Ator1 depende do ator2 para at
 
 # Framework NFR
 
+O NFR Framework é uma abordagem orientada a processos, onde os requisitos não-funcionais são explicitamente representados como metas a serem obtidas
+
 ![nfr](https://cloud.githubusercontent.com/assets/14116020/25785494/34d23efa-3358-11e7-813e-7975d9849d56.png)
 
 # Referências
