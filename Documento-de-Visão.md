@@ -149,7 +149,7 @@ A proposta do serviço ofertado que é abrangida nesse documento, envolve a util
 
 * **Arquitetura**: O sistema deve seguir a arquitetura MVC - Model-View-Controller.
 
-* **Sistema**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel.
+* **Suportabilidade**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel.
 
 * **Qualidade**: O sistema deve seguir uma folha de estilo a ponto de o código ser legivel e de fácil manutenção, tendo como base boas práticas de programação. 
 
@@ -157,9 +157,7 @@ A proposta do serviço ofertado que é abrangida nesse documento, envolve a util
 
 * **Desempenho**: Por ser um sistema web o software necessita de uma conexão estável com a internet para seu funcionamento. A velocidade da internet tem impacto direto no desempenho da aplicação, sendo necessário uma velocidade suficiente para processar as informações e executar as funcionalidades do sistema.
 
-* **Suportabilidade**: O sistema será disponibilizado em formato de site, de modo que será melhor acessado através dos navegadores Google Chrome e/ou Firefox. Devido as características flexíveis apresentadas pela aplicação, o sistema será acessível também via browser no celular.
+* **Segurança**: O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e o sistema deve apresentar uma boa percentagem de cobertura de testes.
 
-* **Confiabilidade**: O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e o sistema deve apresentar uma boa percentagem de cobertura de testes.
-
-* **Padrões de projeto**: O sistema deve apresentar soluções envolvendo melhores práticas utilizando padrões de projeto, tendo um sistema flexivel a mudanças e a evolução do mesmo
+* **Flexibilidade**: O sistema deve apresentar soluções envolvendo melhores práticas utilizando padrões de projeto, tendo um sistema flexivel a mudanças e a evolução do mesmo.
 
