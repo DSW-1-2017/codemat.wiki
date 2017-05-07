@@ -3,9 +3,10 @@ Data|Versão|Responsável|Descrição
 03/04|0.1.0|Wesley Araujo|Criação da estrutura inicial do documento, com diagrama UML.
 30/03|0.2.0|Victor Arnaud|Criação do diagrama i*.
 05/04|0.3.0|Victor Arnaud|Criação do diagrama NFR.
+05/04|0.3.1|Wesley Araujo|Modelo de Domínio refinado.
 
 # Diagrama UML
-[[images/arquitetura-dojo.jpg]]
+[[images/modelo-dominio.jpg]]
 ## Restrições
 * Não existe apenas uma modalidade de Dojo, mas sim duas: Randori e Kata.
   * Randori: Feito em pair programming a partir de um problema dado.
