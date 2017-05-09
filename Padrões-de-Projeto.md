@@ -1,4 +1,10 @@
+# Padrões GoF
 ## Decorator
 ## Factory Method
-## Observer x Subscript
+### Contexto
+### Padrão Original
+### Adaptação para Ruby on Rails
+## Observer x Pub Sub
 ## Facade
+
+# Padrões Grasp
