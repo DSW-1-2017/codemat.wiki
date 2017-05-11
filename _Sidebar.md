@@ -1,13 +1,5 @@
 # [Desenho de Software](Home)
 
-## [Processo de desenvolvimento](Processo-de-Desenvolvimento)
-
-* [[Arquitetura]]
-* [[Folha de Estilo]]
-* [[Quadro de Conhecimento]]
-* [[Product Backlog]]
-* [[Revisão e Retrospectiva]]
-
 ## [Processo de engenharia de requisitos](Processo-de-Engenharia-de-Requisitos)
 
 #### Elicitação:
@@ -26,6 +18,14 @@
 
 * [[Planos de gerenciamento]]
 * [[Documento de Visão]]
+
+## [Processo de desenvolvimento](Processo-de-Desenvolvimento)
+
+* [[Arquitetura]]
+* [[Folha de Estilo]]
+* [[Quadro de Conhecimento]]
+* [[Product Backlog]]
+* [[Revisão e Retrospectiva]]
 
 ## Padrões
 * [[Padrões de Projeto]]
