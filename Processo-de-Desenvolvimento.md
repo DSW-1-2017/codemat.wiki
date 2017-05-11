@@ -41,7 +41,7 @@ Temos como artefatos do projeto:
 
 ## Modelo BPMN
 
-[[images/processo-desenvolvimento.jpg]]
+![processo_desenvolvimento](https://cloud.githubusercontent.com/assets/14116020/25932093/72c3f47a-35e6-11e7-881d-ec7fbd92ed47.png)
 
 ## Restrições
 
