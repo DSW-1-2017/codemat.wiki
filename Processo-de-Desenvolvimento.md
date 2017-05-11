@@ -29,11 +29,8 @@ O gerenciamento da sprint será feito por quadros kanban, na qual teremos 4 quad
 
 Temos como artefatos do projeto:
 
-* Documento de visão
 * Documento de arquitetura
 * Product backlog e Sprints backlog
-* Diagrama de classe, dominio, i* e NFR
-* Planos de gerenciamento
 * Revisão e retrospectiva da sprint
 * Planos de melhoria
 * Incremento do produto
