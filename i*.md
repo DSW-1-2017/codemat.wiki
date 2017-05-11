@@ -30,3 +30,7 @@ De acordo com a legenda os atores são dividos em 3 que são os agentes, posiç�
 * **Piloto** e **copiloto**, no caso de um Dojo Randori, são escolhidos entre a plateia e só existem caso seja essa a categoria do dojo. 
 
 * **Viewer** é um espectador que acompanhará a stream no dia do dojo e espectador estará presencialmente.
+
+### Referências
+
+Istar Wiki. Disponível em:  <http://istar.rwth-aachen.de/tiki-view_articles.php> Acesso em 17 de abril de 2017.
