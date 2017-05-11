@@ -1,13 +1,13 @@
 # [Desenho de Software](Home)
 
-### [Processo de desenvolvimento](Processo-de-Desenvolvimento)
+## [Processo de desenvolvimento](Processo-de-Desenvolvimento)
 
 * [[Arquitetura]]
 * [[Folha de Estilo]]
 * [[Product Backlog]]
 * [[Revisão e Retrospectiva]]
 
-### [Processo de engenharia de requisitos](Processo-de-Engenharia-de-Requisitos)
+## [Processo de engenharia de requisitos](Processo-de-Engenharia-de-Requisitos)
 
 #### Elicitação:
 
