@@ -12,11 +12,11 @@ Podemos ler suas depêndencias da seguinte forma: Ator1 depende do ator2 para at
 
 De acordo com a legenda os atores são dividos em 3 que são os agentes, posições e papeis, no caso um agente ocupa uma posição e realiza um papel, tendo como relação de dependência as metas, tarefas, recursos e softgoals
 
-#### Modelo SD (modelo de dependências estratégicas)
+### Modelo SD (modelo de dependências estratégicas)
 
 ![i*](https://cloud.githubusercontent.com/assets/14116020/25597893/e105906a-2ea7-11e7-86f7-53e8d6b45b4a.png)
 
-#### Restrições
+### Restrições
 
 * Não existe apenas uma modalidade de Dojo, mas sim duas: Randori e Kata.
 
