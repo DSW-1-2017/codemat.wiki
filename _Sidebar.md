@@ -4,6 +4,7 @@
 
 * [[Arquitetura]]
 * [[Folha de Estilo]]
+* [[Quadro de Conhecimento]]
 * [[Product Backlog]]
 * [[Revisão e Retrospectiva]]
 
