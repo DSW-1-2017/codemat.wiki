@@ -8,9 +8,9 @@ Esta etapa inicial recebe o nome de engenharia de requisitos.
 
 O processo a seguir segue três atividades principais:
 
-* **Elicitação ou concepção**: Resumidamente, essa atividade preocupa-se com o levantamento dos principais aspectos, sejam eles funcionais e/ou não funcionais, com base no domínio cognitivo de interesse para construção de uma solução computacional, podemos dizer que passamos de um alto nível de abstração para algo mais próximo do mundo real utilizando várias técnicas de elicitação, no nosso caso utilizamos brainstorming e questionarios.
+* **Elicitação**: Resumidamente, essa atividade preocupa-se com o levantamento dos principais aspectos, sejam eles funcionais e/ou não funcionais, com base no domínio cognitivo de interesse para construção de uma solução computacional, podemos dizer que passamos de um alto nível de abstração para algo mais próximo do mundo real utilizando várias técnicas de elicitação, no nosso caso utilizamos brainstorming e questionarios.
 
-* **Modelagem ou especificação**: Resumidamente, uma vez elicitados os requisitos, deve-se modelar os mesmos de acordo com uma notação adequada, utilizamos como modelagem o framework i* para uma modelagem mais organizacional do projeto, o UML para requisitos funcionais do projeto e o framework NFR para requisitos não funcionais do projeto.
+* **Modelagem**: Resumidamente, uma vez elicitados os requisitos, deve-se modelar os mesmos de acordo com uma notação adequada, utilizamos como modelagem o framework i* para uma modelagem mais organizacional do projeto, o UML para requisitos funcionais do projeto e o framework NFR para requisitos não funcionais do projeto.
 
 * **Análise**: Resumidamente, essa atividade usa a modelagem para obter maior conhecimento sobre as necessidades do software em investigação, no caso estão os planos de análise de riscos, custos, tempo, viabilidade técnica e outros aspectos são levados em consideração.
 
@@ -19,7 +19,6 @@ O processo a seguir segue três atividades principais:
 * Questionarios e brainstorms documentados
 * Diagramas e modelos
 * Planos de análise e gerenciamento
-* Product backlog
 
 ## Modelo BPMN
 
