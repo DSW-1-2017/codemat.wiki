@@ -6,6 +6,7 @@
 
 * [[5W2H]]
 * [[Concepção]]
+* [[Léxico]]
 
 #### Modelagem:
 
