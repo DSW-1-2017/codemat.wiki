@@ -17,6 +17,10 @@ O gerenciamento da sprint será feito por quadros kanban, na qual teremos 4 quad
 * **Review**: Funcionalidades que precisam ser testadas e revisadas
 * **Done**: Funcionalidades concluidas
 
+## Níves
+
+Há uma adaptação em 3 níves dentro do processo, o nível de portifolio é responsavel por gerar a documentação do projeto, o nível de desenvolvimento é onde irá codificar a solução e o nível de gestão é onde irá aplicar as práticas do scrum.
+
 ## Papeis
 
 * **Scrum Team**: Responsavel por garantir que os valores scrum sejam aderidos e práticados, as práticas e regras.
