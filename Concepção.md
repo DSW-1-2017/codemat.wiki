@@ -1,4 +1,17 @@
-# Brainstorming  
+# Brainstorming
+
+* Criar um sistema de monitorias/ dojo.
+* Indicar sala onde acontecerão as monitorias.
+* Indicar experiencia dos monitores, professores.
+* Indicar o horário e local das monitorias
+* Escolher se a aula será privada ou em conjunto com outros alunos.
+* Incentivos ao interessados a dar aula - Dinheiro(aula paga), assistir outras aulas de outros assuntos, voluntario...
+* Ranking do professores, monitores por disciplina( área de conhecimento).
+* Avaliação dos professores pelos alunos.
+* Futuramente permitir selecionar o tipo de monitoria (presencial ou online,hangout..)
+* Tornar o encontro para aprendizado algo casual e comum
+* Possibilitar recompensas informais
+* Possibilitar encontro de grupos de estudos, sem professor específico
 
 # Questionário  
 
