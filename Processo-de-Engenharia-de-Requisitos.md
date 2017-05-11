@@ -19,6 +19,7 @@ O processo a seguir segue três atividades principais:
 * Questionarios e brainstorms documentados
 * Diagramas e modelos
 * Planos de análise e gerenciamento
+* Documento de visão
 
 ## Modelo BPMN
 
