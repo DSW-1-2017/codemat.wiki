@@ -41,17 +41,6 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 
 |||
 |-----|-----|
-|**Título**|Procurar dojo|
-|**Objetivo**|Descrever como o usuário procura um dojo|
-|**Contexto**|Software|
-|**Atores**|Usuário Espectador, Viewer|
-|**Recursos**|Software|
-|**Episódios**|O usuário ao logar no sistema pode ter declarado interesse em algum tema ou localização, com isso o sistema informa ao usuário as aulas de um tema especifico e sua respectiva localização, ou o usuário pode pesquisar aulas de um determinado tema|
-
-### Cenário 05
-
-|||
-|-----|-----|
 |**Título**|Participar do dojo|
 |**Objetivo**|Descrever como o usuário participa do dojo|
 |**Contexto**|Dojo|
@@ -59,7 +48,29 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|local, dojo, computadores|
 |**Episódios**|O usuário ao achar o dojo de interesse e sua localização, ele irá de encontro a esse dojo, no dojo é realizado sessões de coding, utilizando TDD e par programing, e retrospectiva, todo o dojo é realizando em passos de bebê para que todos entendam, no final também há uma sessão para sanar duvidas antes da retrospectiva|
 
+### Cenário 05
+
+|||
+|-----|-----|
+|**Título**|Dojo kata|
+|**Objetivo**|Descrever como funciona o dojo kata|
+|**Contexto**|Dojo|
+|**Atores**|Usuário Espectador, Mediador|
+|**Recursos**|local, dojo, computadores|
+|**Episódios**|O mediador exerce o papel de apresentador na qual ele em passos de bebê para que todos entendam explica uma solução pré pronta para que os participantes possam acompanhar e aprender, a solução dever ser didatica e os espectadores devem conseguir realizar os mesmos passos até o final do dojo|
+
 ### Cenário 06
+
+|||
+|-----|-----|
+|**Título**|Dojo Randori|
+|**Objetivo**|Descrever como funciona o dojo randori|
+|**Contexto**|Dojo|
+|**Atores**|Usuário Espectador, Mediador|
+|**Recursos**|local, dojo, computadores|
+|**Episódios**|A partir de um problema dado os espectadores utilizam de TDD e pair programming para resolver o problema, na qual todos exercem o papel de piloto codificando a solução durante um intervalo de tempo e co-piloto que auxilia o piloto na resolução do problema, de tempo em tempo até o final do dojo vai alternando os papeis de piloto e co-piloto entre os espectadores do dojo|
+
+### Cenário 07
 
 |||
 |-----|-----|
@@ -70,7 +81,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|Software|
 |**Episódios**|O usuário espectador ou viewer ao terminar o dojo pode avaliar o dojo, sua localização e o professor, já o mediador pode avaliar o desempenho dos alunos no dojo|
 
-### Cenário 07
+### Cenário 08
 
 |||
 |-----|-----|
@@ -81,7 +92,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|Software|
 |**Episódios**|O mediador ao final do dojo pode gerar um relatorio sobre o dojo para que sirva de base para futuros dojos|
 
-### Cenário 08
+### Cenário 09
 
 |||
 |-----|-----|
