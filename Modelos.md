@@ -25,6 +25,10 @@ Em construção...
 * Piloto e copiloto, no caso de um Dojo Randori, são escolhidos entre a plateia e só existem caso seja essa a categoria do dojo. 
 * Viewer é um espectador que acompanhará a stream no dia do dojo e espectador estará presencialmente.
 
+#### Diagrama de sequência
+
+![sequencia](https://cloud.githubusercontent.com/assets/14116020/25926938/d08cd090-35c8-11e7-8132-e3be7fe9c9bd.png)
+
 # Framework i*: 
 
 O framework de modelagem i* (i-estrela), originalmente proposto por Yu, trata da modelagem de contextos organizacionais tomando como base os relacionamentos de dependência entre os atores participantes.
