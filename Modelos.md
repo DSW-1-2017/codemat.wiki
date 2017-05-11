@@ -4,7 +4,7 @@ Data|Versão|Responsável|Descrição
 30/03|0.2.0|Victor Arnaud|Criação do diagrama i*.
 05/04|0.3.0|Victor Arnaud|Criação do diagrama NFR.
 05/04|0.3.1|Wesley Araujo|Modelo de Domínio refinado.
-07/04|0.4.0|Victor Arnaud|Criação do diagrama de sequência.
+09/04|0.4.0|Victor Arnaud|Criação do diagrama de sequência.
 
 # Diagrama UML
 
