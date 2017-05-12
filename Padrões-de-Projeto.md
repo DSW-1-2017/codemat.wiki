@@ -57,12 +57,15 @@ Diagrama UML da implementação:
 Código da implementação:
 
 Classes "fábricas":
+
 <a href="Factory Method Impl Code"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKdV9ldWhUWDRRakU"  width="300" ></a>
 
 Controller de onde DojoFactory é chamado:
+
 <a href="Factory Method Impl Code 2"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKSkZsaHJhd1JUV0U"  width="300" ></a>
 
 "Hash" dojos_factories:
+
 <a href="Factory Method Impl Code 3"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKaWdiZHFmWjZBV2M"  width="300" ></a>
 
 
