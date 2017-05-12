@@ -46,8 +46,6 @@ Isso porque, caso existam diversos atributos diferentes, muitos campos da tabela
 #### 2) Polymorphic Association (REMOVIDO)
 Ao longo do projeto, foi utilizado Polymorphic Association, prevendo que tipos diferentes de Dojos teriam uma quantidade relevante de atributos diferentes. Dessa forma, seria interessante ter uma tabela para cada tipo de Dojo.
 
-Pode ser verificado no commit: COLOCAR HEAD...
-
 
 Controller onde DojoFactory é chamado:
 
@@ -70,8 +68,6 @@ Classe concreta (RandoriCreator):
 
 
 ## Template Method (REMOVIDO)
-
-Pode ser verificado nos commits: 
 
 ### Contexto
 
