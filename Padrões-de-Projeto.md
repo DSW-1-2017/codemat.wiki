@@ -26,9 +26,10 @@ Implementação do padrão Delegator nativo do Ruby. Essa classe provê uma mane
 #### 2.1 Contexto
 
 O objetivo desse padrão é encapsular a escolha da classe concreta a ser utilizada para a criação de objetos de um determinado tipo. Ou seja, define uma interface para a criação de um objeto, mas deixa as subclasses decidirem qual classe instanciar. Ele é interessante para reutilização, manutenibilidade, coesão de código. 
-Como ele permite delegar o processo de instanciação às subclasses, pode ser aplicado quando um gargalo da aplicação é a instanciação, podendo, até mesmo melhorar o desempenho da aplicação nessa situação.
 
-Ao utilizar esse padrão, se optássemos por criar novos tipos de Dojos, bastaria adicionarmos uma classe fábrica para o novo tipo de dojo, e esta seguiria a interface definida previamente, não sendo necessárias muitas alterações no restante do código. Por isso, decidimos utilizar este padrão.
+Como ele permite delegar o processo de instanciação às subclasses, pode ser aplicado quando um gargalo da aplicação é o grande número de instanciações, podendo, dessa forma, melhorar o desempenho da aplicação nessa situação.
+
+Ao utilizar esse padrão, se optássemos por criar novos tipos de Dojos, bastaria adicionarmos uma classe fábrica para o novo tipo de dojo, e esta seguiria a interface definida previamente, não sendo necessárias muitas alterações no restante do código. Percebe-se, portanto, que o foco do grupo ao utilizar este padrão foi em facilitar a manutenção e expansão do software, apesar de ele também ser útil em outros aspectos.
 
 
 #### 2.2 Padrão Original
