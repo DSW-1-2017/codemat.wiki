@@ -25,9 +25,12 @@ Implementação do padrão Delegator nativo do Ruby. Essa classe provê uma mane
 ### 2. Factory Method
 #### 2.1 Contexto
 
-O objetivo desse padrão é encapsular a escolha da classe concreta a ser utilizada para a criação de objetos de um tipo específico.Ele é interessante para reutilização, manutenibilidade, coesão de código.
+O objetivo desse padrão é encapsular a escolha da classe concreta a ser utilizada para a criação de objetos de um determinado tipo. Ou seja, define uma interface para a criação de um objeto, mas deixa as subclasses decidirem qual classe instanciar. Ele é interessante para reutilização, manutenibilidade, coesão de código. 
+Como ele permite delegar o processo de instanciação às subclasses, pode ser aplicado quando um gargalo da aplicação é a instanciação, podendo, até mesmo melhorar o desempenho da aplicação nessa situação.
 
-Se optarmos por ampliar as categorias de dojo, basta adicionarmos uma classe construtora para a classe associada. << FATA COMPLEMENTAR.
+Ao utilizar esse padrão, se optássemos por criar novos tipos de Dojos, bastaria adicionarmos uma classe fábrica para o novo tipo de dojo, e esta seguiria a interface definida previamente, não sendo necessárias muitas alterações no restante do código. Por isso, decidimos utilizar este padrão.
+
+
 #### 2.2 Padrão Original
 
 <a href="Factory Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKcUU3cmVGMkk0TUE"  width="400" ></a>
@@ -49,6 +52,8 @@ Isso porque, caso existam diversos atributos diferentes, muitos campos da tabela
 
 ##### 2.3.2 Polymorphic Association (REMOVIDO)
 Ao longo do projeto, foi utilizado Polymorphic Association, prevendo que tipos diferentes de Dojos teriam uma quantidade relevante de atributos diferentes. Dessa forma, seria interessante ter uma tabela para cada tipo de Dojo.
+
+Nesta situação, diferentemente do STI, a tabela Dojo seria criada na classe relacionada a "fábrica genérica" e as tabelas dos tipos de Dojo nas "fábricas" específicas (relacionadas a eles). Isso ocorreria devido a necessidade de criação de uma tabela para a classe Dojo. Portanto, o foco não seria em melhorar a performance na criação, mas sim facilitar a manutenção e expansão do software.
 
 
 Controller onde DojoFactory é chamado:
