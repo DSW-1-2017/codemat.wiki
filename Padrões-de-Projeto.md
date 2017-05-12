@@ -79,7 +79,7 @@ Classe concreta (RandoriCreator):
 
 **Observações:**
 
-* Esse padrão foi removido do projeto pois percebeu-se que os atributos entre os diversos Dojos seriam muito parecidos. Somado a isso o STI tornava o código mais simples e se adequava melhor ao padrão Factory Method.
+* A implementação desse padrão utilizando Polymorphic Association foi substituída por STI, pois percebeu-se que os atributos entre os diversos Dojos seriam muito parecidos. Somado a isso o STI tornava o código mais simples e se adequava melhor ao padrão Factory Method.
 
 ### 3. Template Method **(REMOVIDO)**
 #### 3.1 Contexto
