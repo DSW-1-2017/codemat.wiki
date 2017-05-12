@@ -20,7 +20,7 @@ O objetivo desse padrão é encapsular a escolha da classe concreta a ser utiliz
 Se optarmos por ampliar as categorias de dojo, basta adicionarmos uma classe construtora para a classe associada. << FATA COMPLEMENTAR.
 ### Padrão Original
 
-![Factory Method UML](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKcUU3cmVGMkk0TUE =250x)
+![Factory Method UML](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKcUU3cmVGMkk0TUE)
 
 ### Adaptações para Ruby on Rails
 
