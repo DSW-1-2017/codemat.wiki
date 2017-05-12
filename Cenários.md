@@ -1,7 +1,3 @@
-Data|Versão|Responsável|Descrição
-----|------|----------|---------
-10/05|1.0.0|Victor Arnaud|Cenários.
-
 Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas, assim como elicitar a parte comportamental do software, sua dinâmica e/ou seu fluxo.
 
 ### Cenário 01
