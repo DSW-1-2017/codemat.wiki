@@ -57,7 +57,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Contexto**|Dojo|
 |**Atores**|Usuário Espectador, Mediador|
 |**Recursos**|local, dojo, computadores|
-|**Episódios**|O mediador exerce o papel de apresentador na qual ele em passos de bebê para que todos entendam explica uma solução pré pronta para que os participantes possam acompanhar e aprender, a solução dever ser didatica e os espectadores devem conseguir realizar os mesmos passos até o final do dojo|
+|**Episódios**|O mediador exerce o papel de apresentador, na qual ele em passos de bebê para que todos entendam, explica uma solução pré pronta para que os participantes possam acompanhar e aprender, a solução dever ser didatica e os espectadores devem conseguir realizar os mesmos passos até o final do dojo|
 
 ### Cenário 06
 
