@@ -39,11 +39,19 @@ Visto que a camada de persistencia utilizada é baseada em um banco de dados rel
 * Somente uma tabela na qual os dados das classes filhas são salvos juntamente com os dados das classes pai - **STI (Single Table Inheritance)**.
 
 #### 1) STI
-SIT ou Single Table Inheritance é um técnica interessante para ser utilizada quando as classes 
+SIT ou Single Table Inheritance é um técnica interessante para ser utilizada quando as classes filhas tem os mesmos atributos ou muito poucos atributos diferentes.
+Isso porque, caso existam diversos atributos diferentes, muitos campos da tabela serão vazios.
 
-#### 2) Polymorphic Association
 
-## Template Method
+#### 2) Polymorphic Association (REMOVIDO)
+Ao longo do projeto, foi utilizado Polymorphic Association, prevendo que tipos diferentes de Dojos teriam uma quantidade relevante de atributos diferentes. Dessa forma, seria interessante ter uma tabela para cada tipo de Dojo.
+
+Pode ser verificado nos commits: 
+
+## Template Method (REMOVIDO)
+
+Pode ser verificado nos commits: 
+
 ### Contexto
 
 O objetivo deste padrão é definir a ordem na qual determinados passos devem ser realizados a fim de resolver um problema, mas permitir que esses passos sejam realizados de formas diferentes de acordo com o contexto.
