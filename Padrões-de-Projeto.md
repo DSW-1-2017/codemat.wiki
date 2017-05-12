@@ -43,9 +43,32 @@ Visto que a camada de persistencia utilizada é baseada em um banco de dados rel
 * Somente uma tabela na qual os dados das classes filhas são salvos juntamente com os dados das classes pai - **STI (Single Table Inheritance)**.
 
 ##### 2.3.1 STI
-SIT ou Single Table Inheritance é um técnica interessante para ser utilizada quando as classes 
+SIT ou Single Table Inheritance é um técnica interessante para ser utilizada quando as classes filhas tem os mesmos atributos ou muito poucos atributos diferentes.
+Isso porque, caso existam diversos atributos diferentes, muitos campos da tabela serão vazios.
+
 
 ##### 2.3.2 Polymorphic Association
+Ao longo do projeto, foi utilizado Polymorphic Association, prevendo que tipos diferentes de Dojos teriam uma quantidade relevante de atributos diferentes. Dessa forma, seria interessante ter uma tabela para cada tipo de Dojo.
+
+
+Controller onde DojoFactory é chamado:
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbE5RdVB4R2tMcmM"  width="400" ></a>
+
+Classe abstrata (DojoCreator) em que o template é definido:
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbWdDY0pVU0F4UUE"  width="300" ></a>
+
+
+Classe concreta (KataCreator):
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKaFNjYmRuNUY3YUU"  width="300" ></a>
+
+
+Classe concreta (RandoriCreator):
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU"  width="300" ></a>
+
 
 ### 3. Template Method
 #### 3.1 Contexto
