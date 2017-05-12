@@ -14,7 +14,13 @@
 ## Factory Method
 ### Contexto
 
+O objetivo desse padrão é encapsular a escolha da classe concreta a ser utilizada para a criação de objetos de um tipo específico.Ele é interessante para reutilização, manutenibilidade, coesão de código.
+
+
+Se optarmos por ampliar as categorias de dojo, basta adicionarmos uma classe construtora para a classe associada. << FATA COMPLEMENTAR.
 ### Padrão Original
+
+![Factory Method UML](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKcUU3cmVGMkk0TUE =250x)
 
 ### Adaptações para Ruby on Rails
 
