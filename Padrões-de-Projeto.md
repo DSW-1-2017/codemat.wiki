@@ -1,16 +1,17 @@
 # Padrões GoF
-## 1. Decorator
-#### 1.1 Contexto
+## Decorator
+### Contexto
 
 Com o crescimento do software e o desenvolvimento de novas funcionalidades, a tendência dos arquivos da view é tornarem-se um grande impedimento à garantia de manutenibilidade do programa. A redução desses arquivos pode ser feita de diversas maneiras diferentes. Uma das abordagens mais utilizadas é a separação desses diversos arquivos em _partials_, pequenas porções de HTML embarcado que juntos constituem uma página completa.  
 O grande problema se concentra no excesso de condicionais inseridos nas views, os quais servem para renderizar diferentes parciais dependendo das informações dos objetos que estão sendo inseridas.  
 Uma maneira de evitar que isso aconteça e as _views_ fiquem carregadas de lógica é implementar decorators que sabem qual template renderizar para uma determinada chamada genérica, reduzindo significativamente a quantidade de caminhos condicionais nas _views_.
 
-#### Padrão Original
+
+### Padrão Original
 
 [[images/decorator_pattern.png]]
 
-#### Adaptação para Ruby on Rails
+### Adaptação para Ruby on Rails
 
 [[images/my_decorator.png]]
 
@@ -19,11 +20,26 @@ Uma maneira de evitar que isso aconteça e as _views_ fiquem carregadas de lógi
 ## Factory Method
 ### Contexto
 
+O objetivo desse padrão é encapsular a escolha da classe concreta a ser utilizada para a criação de objetos de um tipo específico.Ele é interessante para reutilização, manutenibilidade, coesão de código.
+
+
+Se optarmos por ampliar as categorias de dojo, basta adicionarmos uma classe construtora para a classe associada. << FATA COMPLEMENTAR.
 ### Padrão Original
+
+<a href="Factory Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKcUU3cmVGMkk0TUE"  width="400" ></a>
 
 ### Adaptações para Ruby on Rails
 
+Visto que a camada de persistencia utilizada é baseada em um banco de dados relacional, os dados das classes filhas poderiam ser armazenadas das seguinte formas:
+
+* Uma tabela para cada classe filha e nenhuma tabela para a classe pai.
+
+* Uma tabela para cada classe filha e uma classe pai com dois campos adicionais (armazenando a ID e o tipo) das classes filhas - **Polymorphic Association**.
+
+* Somente uma tabela na qual os dados das classes filhas são salvos juntamente com os dados das classes pai - **STI (Single Table Inheritance)**.
+
 #### 1) STI
+SIT ou Single Table Inheritance é um técnica interessante para ser utilizada quando as classes 
 
 #### 2) Polymorphic Association
 
@@ -38,28 +54,35 @@ Pensamos inicialmente que todos os tipos de Dojo teriam alguns atributos (e rela
 
 ### Padrão Original
 
-![Template Method UML](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKWHhCRU9SX0ZRbUU)
+<a href="Template Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKWHhCRU9SX0ZRbUU"  width="400" ></a>
 
 ### Adaptações para Ruby on Rails
 
 **Diagrama da Implementação:**
-![Template Method Implementation](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKekpaaU42ZGRWZEk)
+
+<a href="Template Method Implementation"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKekpaaU42ZGRWZEk"  width="400" ></a>
 
 **Código Implementado:**
 
 Foram utilizados os seguinte arquivos para a implementação desse padrão:
-![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKem1EcDhqMEdIQUU)
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKem1EcDhqMEdIQUU"  width="150" ></a>
+
 
 Classe abstrata (DojoCreator) em que o template é definido:
-![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbWdDY0pVU0F4UUE)
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbWdDY0pVU0F4UUE"  width="300" ></a>
 
 
 Classe concreta (KataCreator):
-![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKaFNjYmRuNUY3YUU)
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKaFNjYmRuNUY3YUU"  width="300" ></a>
 
 
 Classe concreta (RandoriCreator):
-![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU)
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU"  width="300" ></a>
+
 
 **Observações**
 
