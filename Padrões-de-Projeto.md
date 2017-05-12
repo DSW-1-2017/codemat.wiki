@@ -133,8 +133,6 @@ Esse padrão foi removido do projeto DEVIDO a...
 
 #### 4.3 Observer x PubSub
 
-### 5. Facade
-
 ## Padrões Grasp
 ### 1. Creator
 ### 2. High Coesion
