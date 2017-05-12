@@ -1,7 +1,3 @@
-Data|Versão|Responsável|Descrição
-----|------|----------|---------
-05/04|1.0.0|Victor Arnaud|Criação do diagrama NFR.
-
 ### Framework NFR
 
 O NFR Framework é uma abordagem orientada a processos, onde os requisitos não-funcionais são explicitamente representados como metas a serem obtidas e como serão obtidas
