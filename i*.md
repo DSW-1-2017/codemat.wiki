@@ -1,7 +1,3 @@
-Data|Versão|Responsável|Descrição
-----|------|----------|---------
-30/03|1.0.0|Victor Arnaud|Criação do diagrama i*.
-
 # Framework i*: 
 
 O framework de modelagem i* (i-estrela), originalmente proposto por Yu, trata da modelagem de contextos organizacionais tomando como base os relacionamentos de dependência entre os atores participantes.
