@@ -51,11 +51,13 @@ SIT ou Single Table Inheritance é um técnica interessante para ser utilizada q
 Isso porque, caso existam diversos atributos diferentes, muitos campos da tabela serão vazios.
 
 
-##### 2.3.2 Polymorphic Association (REMOVIDO)
+##### 2.3.2 Polymorphic Association **(REMOVIDO)**
+
 Ao longo do projeto, foi utilizado Polymorphic Association, prevendo que tipos diferentes de Dojos teriam uma quantidade relevante de atributos diferentes. Dessa forma, seria interessante ter uma tabela para cada tipo de Dojo.
 
 Nesta situação, diferentemente do STI, a tabela Dojo seria criada na classe relacionada a "fábrica genérica" e as tabelas dos tipos de Dojo nas "fábricas" específicas (relacionadas a eles). Isso ocorreria devido a necessidade de criação de uma tabela para a classe Dojo. Portanto, o foco não seria em melhorar a performance na criação, mas sim facilitar a manutenção e expansão do software.
 
+<a href="Factory Method Impl"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKT3B6RS1yZVFKakk"  width="500" ></a>
 
 Controller onde DojoFactory é chamado:
 
@@ -76,7 +78,7 @@ Classe concreta (RandoriCreator):
 <a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU"  width="300" ></a>
 
 
-### 3. Template Method
+### 3. Template Method **(REMOVIDO)**
 #### 3.1 Contexto
 
 O objetivo deste padrão é definir a ordem na qual determinados passos devem ser realizados a fim de resolver um problema, mas permitir que esses passos sejam realizados de formas diferentes de acordo com o contexto.
