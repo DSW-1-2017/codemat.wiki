@@ -21,6 +21,7 @@ Se optarmos por ampliar as categorias de dojo, basta adicionarmos uma classe con
 ### Padrão Original
 
 ![Factory Method UML](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKcUU3cmVGMkk0TUE)
+<a href="Factory Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKcUU3cmVGMkk0TUE" align="left" width="250" ></a>
 
 ### Adaptações para Ruby on Rails
 
