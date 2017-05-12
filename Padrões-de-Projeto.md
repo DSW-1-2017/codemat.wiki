@@ -25,28 +25,28 @@ Pensamos inicialmente que todos os tipos de Dojo teriam alguns atributos (e rela
 
 ### Padrão Original
 
-![Template Method UML](https://lh3.googleusercontent.com/bxEZx1zp5Rgf8SCZC2YZRqM2RWNVJRL2sweFw8xAephI3jIj__waRkKqbH-AImqtzlTapoLISVgo9jQ=w1788-h1464-rw)
+![Template Method UML](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKWHhCRU9SX0ZRbUU)
 
 ### Adaptações para Ruby on Rails
 
 Diagrama da Implementação:
 ![Template Method Implementation](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKekpaaU42ZGRWZEk)
 
-Código da Implementação:
+Código Implementado:
 
 Foram utilizados os seguinte arquivos para a implementação desse padrão:
-![](https://lh3.googleusercontent.com/D55GvP85cT4CEqCjHnKViv9zoQX-9ZibJiQeGhTLPcp4AAUzr8EX40wqQu4nChf7QWhe1DYWT-nSWEU=w2270-h1464)
+![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKem1EcDhqMEdIQUU)
 
 Classe abstrata (DojoCreator) em que o template é definido:
-![](https://lh4.googleusercontent.com/ibgDGs4Gk_n5-CWzAyDFLq6bQHF8SXTPDEoHBAr0VtFZrzdcpZG3a--BLOVAd3Ph8fCw7rJq9HOi1qU=w2270-h1464-rw)
+![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbWdDY0pVU0F4UUE)
 
 
 Classe concreta (KataCreator):
-![](https://lh6.googleusercontent.com/XHroZEBn6hneYqCQEDby5e1BvCTcHkTrUlU-7bzaZqSiZ3Nic9Z-iNz6UdrFm9ueRyPfSIF-QOK1PFc=w1788-h1464)
+![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKaFNjYmRuNUY3YUU)
 
 
 Classe concreta (RandoriCreator):
-![](https://lh5.googleusercontent.com/Ceo4m7lj6Vf5UQYqUY1r-pI-C3_g6dn_A4AzUFS19TxFkAXENOJ_lEQ2vF9qJsfE_CJuvF5oAbhEyxg=w2270-h1464)
+![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU)
 
 ## Observer x Pub Sub
 ## Facade
