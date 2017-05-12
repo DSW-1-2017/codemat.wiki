@@ -46,7 +46,28 @@ Isso porque, caso existam diversos atributos diferentes, muitos campos da tabela
 #### 2) Polymorphic Association (REMOVIDO)
 Ao longo do projeto, foi utilizado Polymorphic Association, prevendo que tipos diferentes de Dojos teriam uma quantidade relevante de atributos diferentes. Dessa forma, seria interessante ter uma tabela para cada tipo de Dojo.
 
-Pode ser verificado nos commits: 
+Pode ser verificado no commit: COLOCAR HEAD...
+
+
+Controller onde DojoFactory é chamado:
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbE5RdVB4R2tMcmM"  width="400" ></a>
+
+Classe abstrata (DojoCreator) em que o template é definido:
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbWdDY0pVU0F4UUE"  width="300" ></a>
+
+
+Classe concreta (KataCreator):
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKaFNjYmRuNUY3YUU"  width="300" ></a>
+
+
+Classe concreta (RandoriCreator):
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU"  width="300" ></a>
+
+
 
 ## Template Method (REMOVIDO)
 
