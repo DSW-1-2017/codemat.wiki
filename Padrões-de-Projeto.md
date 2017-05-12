@@ -20,7 +20,6 @@ O objetivo desse padrão é encapsular a escolha da classe concreta a ser utiliz
 Se optarmos por ampliar as categorias de dojo, basta adicionarmos uma classe construtora para a classe associada. << FATA COMPLEMENTAR.
 ### Padrão Original
 
-![Factory Method UML](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKcUU3cmVGMkk0TUE)
 <a href="Factory Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKcUU3cmVGMkk0TUE"  width="400" ></a>
 
 ### Adaptações para Ruby on Rails
@@ -39,18 +38,17 @@ Dessa forma, o padrão foi utilizado em conjunto com o Factory Method a fim de d
 Pensamos inicialmente que todos os tipos de Dojo teriam alguns atributos (e relações com outras classes) diferentes e outros semelhantes. Portanto, ao criar um tipo de Dojo, os atributos (e as relações com outros objetos) que fossem comuns seriam especificados diretamente na função “template”, porém os específicos de cada tipo de Dojo seriam definidos nas classes correspondentes e chamadas pela função “template".
 
 ### Padrão Original
-
-![Template Method UML](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKWHhCRU9SX0ZRbUU)
+<a href="Template Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKWHhCRU9SX0ZRbUU"  width="400" ></a>
 
 ### Adaptações para Ruby on Rails
 
 **Diagrama da Implementação:**
-![Template Method Implementation](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKekpaaU42ZGRWZEk)
-
+<a href="Template Method Implementation"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKekpaaU42ZGRWZEk"  width="400" ></a>
 **Código Implementado:**
 
 Foram utilizados os seguinte arquivos para a implementação desse padrão:
-![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKem1EcDhqMEdIQUU)
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKem1EcDhqMEdIQUU"  width="100" ></a>
+
 
 Classe abstrata (DojoCreator) em que o template é definido:
 ![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbWdDY0pVU0F4UUE)
