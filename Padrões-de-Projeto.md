@@ -25,7 +25,7 @@ Pensamos inicialmente que todos os tipos de Dojo teriam alguns atributos (e rela
 
 ### Padrão Original
 
-![Template Method UML](https://lh3.googleusercontent.com/gdR1DUp0Fa0-_o8feUC-ZTQnMXZ5BYjoPoUGhj72Ak4eGtmT5WTbCsimt7QAcrOAszHMUrr3yh8BjYI=w2270-h1464-rw)
+![Template Method UML](https://lh3.googleusercontent.com/bxEZx1zp5Rgf8SCZC2YZRqM2RWNVJRL2sweFw8xAephI3jIj__waRkKqbH-AImqtzlTapoLISVgo9jQ=w1788-h1464-rw)
 
 ### Adaptações para Ruby on Rails
 
