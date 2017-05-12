@@ -2,7 +2,13 @@
 ## Decorator
 ### Contexto
 ### Padrão Original
+
+[[images/decorator_pattern.png]]
+
 ### Adaptação para Ruby on Rails
+
+[[images/my_decorator.png]]
+
 #### Simple Delegator
 
 ## Factory Method
@@ -54,7 +60,18 @@ Classe concreta (RandoriCreator):
 
 Esse padrão foi removido do projeto DEVIDO a...
 
-## Observer x Pub Sub
+## Observer
+
+### Padrão Original
+
+[[images/observer_pattern.png]]
+
+### Adaptação para Ruby on Rails
+
+[[images/my_observer_pattern.png]]
+
+### Observer x PubSub
+
 ## Facade
 
 # Padrões Grasp
