@@ -1,34 +1,38 @@
 # Padrões GoF
-## Decorator
-### Contexto
+### 1. Decorator
+#### 1.1 Contexto
 
 Com o crescimento do software e o desenvolvimento de novas funcionalidades, a tendência dos arquivos da view é tornarem-se um grande impedimento à garantia de manutenibilidade do programa. A redução desses arquivos pode ser feita de diversas maneiras diferentes. Uma das abordagens mais utilizadas é a separação desses diversos arquivos em _partials_, pequenas porções de HTML embarcado que juntos constituem uma página completa.  
 O grande problema se concentra no excesso de condicionais inseridos nas views, os quais servem para renderizar diferentes parciais dependendo das informações dos objetos que estão sendo inseridas.  
 Uma maneira de evitar que isso aconteça e as _views_ fiquem carregadas de lógica é implementar decorators que sabem qual template renderizar para uma determinada chamada genérica, reduzindo significativamente a quantidade de caminhos condicionais nas _views_.
 
 
-### Padrão Original
+#### 1.2 Padrão Original
 
-[[images/decorator_pattern.png]]
+<a href="Decorator UML"><img src="https://raw.githubusercontent.com/wiki/DSW-1-2017/codemat/images/decorator_pattern.png"  width="400" ></a>
 
-### Adaptação para Ruby on Rails
+#### 1.3 Adaptação para Ruby on Rails
 
-[[images/my_decorator.png]]
+A classe nativa do Ruby, Simple Delegator, retira a necessidade de se implementar uma herança direta entre Dojo e DojoDecorator. A utilização dessa classe é explicada no item 1.4.  
+Além disso, a utilização de Procs do Ruby, blocos de código tratados como objetos, permite a implementação dinâmica de diferentes comportamentos dependendo do objeto decorado. No nosso caso, os métodos de renderização passam diferentes parâmetros para diferentes templates, isso simula a criação das classes RandoriDecorator e KataDecorator.  
 
-#### Simple Delegator
+<a href="Decorator UML"><img src="https://raw.githubusercontent.com/wiki/DSW-1-2017/codemat/images/my_decorator.png"  width="400" ></a>
 
-## Factory Method
-### Contexto
+#### 1.4 Simple Delegator
+
+Implementação do padrão Delegator nativo do Ruby. Essa classe provê uma maneira de delegar todas as chamadas de métodos para um determinado objeto passado no construtor. Também é possível modificar o objeto a partir de sua instância.
+
+### 2. Factory Method
+#### 2.1 Contexto
 
 O objetivo desse padrão é encapsular a escolha da classe concreta a ser utilizada para a criação de objetos de um tipo específico.Ele é interessante para reutilização, manutenibilidade, coesão de código.
 
-
 Se optarmos por ampliar as categorias de dojo, basta adicionarmos uma classe construtora para a classe associada. << FATA COMPLEMENTAR.
-### Padrão Original
+#### 2.2 Padrão Original
 
 <a href="Factory Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKcUU3cmVGMkk0TUE"  width="400" ></a>
 
-### Adaptações para Ruby on Rails
+#### 2.3 Adaptações para Ruby on Rails
 
 Visto que a camada de persistencia utilizada é baseada em um banco de dados relacional, os dados das classes filhas poderiam ser armazenadas das seguinte formas:
 
@@ -38,13 +42,13 @@ Visto que a camada de persistencia utilizada é baseada em um banco de dados rel
 
 * Somente uma tabela na qual os dados das classes filhas são salvos juntamente com os dados das classes pai - **STI (Single Table Inheritance)**.
 
-#### 1) STI
+##### 2.3.1 STI
 SIT ou Single Table Inheritance é um técnica interessante para ser utilizada quando as classes 
 
-#### 2) Polymorphic Association
+##### 2.3.2 Polymorphic Association
 
-## Template Method
-### Contexto
+### 3. Template Method
+#### 3.1 Contexto
 
 O objetivo deste padrão é definir a ordem na qual determinados passos devem ser realizados a fim de resolver um problema, mas permitir que esses passos sejam realizados de formas diferentes de acordo com o contexto.
 
@@ -52,11 +56,11 @@ Dessa forma, o padrão foi utilizado em conjunto com o Factory Method a fim de d
  
 Pensamos inicialmente que todos os tipos de Dojo teriam alguns atributos (e relações com outras classes) diferentes e outros semelhantes. Portanto, ao criar um tipo de Dojo, os atributos (e as relações com outros objetos) que fossem comuns seriam especificados diretamente na função “template”, porém os específicos de cada tipo de Dojo seriam definidos nas classes correspondentes e chamadas pela função “template".
 
-### Padrão Original
+#### 3.2 Padrão Original
 
 <a href="Template Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKWHhCRU9SX0ZRbUU"  width="400" ></a>
 
-### Adaptações para Ruby on Rails
+#### 3.3 Adaptações para Ruby on Rails
 
 **Diagrama da Implementação:**
 
@@ -88,21 +92,21 @@ Classe concreta (RandoriCreator):
 
 Esse padrão foi removido do projeto DEVIDO a...
 
-## Observer
+### 4. Observer
 
-### Padrão Original
+#### 4.1 Padrão Original
 
 [[images/observer_pattern.png]]
 
-### Adaptação para Ruby on Rails
+#### 4.2 Adaptação para Ruby on Rails
 
 [[images/my_observer_pattern.png]]
 
-### Observer x PubSub
+#### 4.3 Observer x PubSub
 
-## Facade
+### 5. Facade
 
-# Padrões Grasp
-## Creator
-## High Coesion
-## Controller
+## Padrões Grasp
+### 1. Creator
+### 2. High Coesion
+### 3. Controller
