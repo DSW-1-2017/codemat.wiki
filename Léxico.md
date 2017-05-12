@@ -1,7 +1,3 @@
-Data|Versão|Responsável|Descrição
-----|------|----------|---------
-10/04|0.1.0|Victor Arnaud|Criação do léxico.
-
 ### Definição
 
 O principal objetivo dos léxicos é a identificação de palavras ou frases peculiares ao meio social da aplicação sob estudo.
