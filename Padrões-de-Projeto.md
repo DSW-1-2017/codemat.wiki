@@ -50,6 +50,13 @@ Visto que a camada de persistencia utilizada é baseada em um banco de dados rel
 SIT ou Single Table Inheritance é um técnica interessante para ser utilizada quando as classes filhas tem os mesmos atributos ou muito poucos atributos diferentes.
 Isso porque, caso existam diversos atributos diferentes, muitos campos da tabela serão vazios.
 
+Diagrama UML da implementação:
+
+<a href="Factory Method Impl"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbHN0LVdPNzZyUmc"  width="500" ></a>
+
+Código da implementação:
+
+<a href="Factory Method Impl"><img src="https://drive.google.com/uc?export=view&id=https://drive.google.com/open?id=0B8jEDVP6IcfKdV9ldWhUWDRRakU"  width="300" ></a>
 
 ##### 2.3.2 Polymorphic Association **(REMOVIDO)**
 
