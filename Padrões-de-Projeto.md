@@ -24,6 +24,14 @@ Se optarmos por ampliar as categorias de dojo, basta adicionarmos uma classe con
 
 ### Adaptações para Ruby on Rails
 
+Visto que a camada de persistencia utilizada é baseada em um banco de dados relacional, os dados das classes filhas poderiam ser armazenadas das seguinte formas:
+
+* Uma tabela para cada classe filha e nenhuma tabela para a classe pai.
+
+* Uma tabela para cada classe filha e uma classe pai com dois campos adicionais (armazenando a ID e o tipo) das classes filhas **Polymorphic Association**.
+
+* Somente uma tabela na qual os dados das classes filhas são salvos juntamente com os dados das classes pai - **STI**.
+
 #### 1) STI
 
 #### 2) Polymorphic Association
