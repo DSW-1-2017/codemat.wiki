@@ -50,6 +50,7 @@ Classe concreta (RandoriCreator):
 ![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU)
 
 **Observações**
+
 Esse padrão foi removido do projeto DEVIDO a...
 
 ## Observer x Pub Sub
