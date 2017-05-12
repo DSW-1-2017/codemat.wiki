@@ -38,28 +38,36 @@ Dessa forma, o padrão foi utilizado em conjunto com o Factory Method a fim de d
 Pensamos inicialmente que todos os tipos de Dojo teriam alguns atributos (e relações com outras classes) diferentes e outros semelhantes. Portanto, ao criar um tipo de Dojo, os atributos (e as relações com outros objetos) que fossem comuns seriam especificados diretamente na função “template”, porém os específicos de cada tipo de Dojo seriam definidos nas classes correspondentes e chamadas pela função “template".
 
 ### Padrão Original
+
 <a href="Template Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKWHhCRU9SX0ZRbUU"  width="400" ></a>
 
 ### Adaptações para Ruby on Rails
 
 **Diagrama da Implementação:**
+
 <a href="Template Method Implementation"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKekpaaU42ZGRWZEk"  width="400" ></a>
+
 **Código Implementado:**
 
 Foram utilizados os seguinte arquivos para a implementação desse padrão:
-<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKem1EcDhqMEdIQUU"  width="100" ></a>
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKem1EcDhqMEdIQUU"  width="150" ></a>
 
 
 Classe abstrata (DojoCreator) em que o template é definido:
-![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbWdDY0pVU0F4UUE)
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbWdDY0pVU0F4UUE"  width="300" ></a>
 
 
 Classe concreta (KataCreator):
-![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKaFNjYmRuNUY3YUU)
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKaFNjYmRuNUY3YUU"  width="300" ></a>
 
 
 Classe concreta (RandoriCreator):
-![](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU)
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU"  width="300" ></a>
+
 
 **Observações**
 
