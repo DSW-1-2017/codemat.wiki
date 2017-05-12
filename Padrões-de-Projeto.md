@@ -35,10 +35,10 @@ Diagrama da Implementação:
 Código da Implementação:
 
 Foram utilizados os seguinte arquivos para a implementação desse padrão:
-![](https://lh6.googleusercontent.com/AUwzhpOQ24Ea7TfHA3U9Ir43puxZBZtiYFMy_q0Gxs-CPvP2YZuO3fwuIjAoh2X1NHyjBzjPmjClckk=w2270-h1464)
+![](https://lh3.googleusercontent.com/D55GvP85cT4CEqCjHnKViv9zoQX-9ZibJiQeGhTLPcp4AAUzr8EX40wqQu4nChf7QWhe1DYWT-nSWEU=w2270-h1464)
 
 Classe abstrata (DojoCreator) em que o template é definido:
-![](https://lh4.googleusercontent.com/82gy4rVDa3XQ50RBsgxmO4PMfMNjatl4fOyopNkg1dMBQi8OqYNCr4_uZSV3fe2E_CP-38Z3jywQ4F0=w2270-h1464-rw)
+![](https://lh4.googleusercontent.com/ibgDGs4Gk_n5-CWzAyDFLq6bQHF8SXTPDEoHBAr0VtFZrzdcpZG3a--BLOVAd3Ph8fCw7rJq9HOi1qU=w2270-h1464-rw)
 
 
 Classe concreta (KataCreator):
