@@ -77,6 +77,9 @@ Classe concreta (RandoriCreator):
 
 <a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU"  width="300" ></a>
 
+**Observações:**
+
+* Esse padrão foi removido do projeto pois percebeu-se que os atributos entre os diversos Dojos seriam muito parecidos. Somado a isso o STI tornava o código mais simples e se adequava melhor ao padrão Factory Method.
 
 ### 3. Template Method **(REMOVIDO)**
 #### 3.1 Contexto
@@ -89,13 +92,13 @@ Pensamos inicialmente que todos os tipos de Dojo teriam alguns atributos (e rela
 
 #### 3.2 Padrão Original
 
-<a href="Template Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKWHhCRU9SX0ZRbUU"  width="400" ></a>
+<a href="Template Method UML"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKWHhCRU9SX0ZRbUU"  width="300" ></a>
 
 #### 3.3 Adaptações para Ruby on Rails
 
 **Diagrama da Implementação:**
 
-<a href="Template Method Implementation"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKekpaaU42ZGRWZEk"  width="400" ></a>
+<a href="Template Method Implementation"><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKekpaaU42ZGRWZEk"  width="300" ></a>
 
 **Código Implementado:**
 
@@ -119,9 +122,11 @@ Classe concreta (RandoriCreator):
 <a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU"  width="300" ></a>
 
 
-**Observações**
+**Observações:**
 
-Esse padrão foi removido do projeto DEVIDO a...
+* Esse padrão foi removido do projeto pois percebeu-se que os atributos entre os diversos Dojos seriam muito parecidos, não sendo necessário um template para a criação deles. Somado a isso, considerando a complexidade adicionada ao código, e ao contexto associado, optamos por remover o padrão.
+
+
 
 ### 4. Observer
 
