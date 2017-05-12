@@ -43,29 +43,29 @@ SIT ou Single Table Inheritance é um técnica interessante para ser utilizada q
 Isso porque, caso existam diversos atributos diferentes, muitos campos da tabela serão vazios.
 
 
-_#### 2) Polymorphic Association (REMOVIDO)_
-_Ao longo do projeto, foi utilizado Polymorphic Association, prevendo que tipos diferentes de Dojos teriam uma quantidade relevante de atributos diferentes. Dessa forma, seria interessante ter uma tabela para cada tipo de Dojo._
+#### 2) Polymorphic Association (REMOVIDO)
+Ao longo do projeto, foi utilizado Polymorphic Association, prevendo que tipos diferentes de Dojos teriam uma quantidade relevante de atributos diferentes. Dessa forma, seria interessante ter uma tabela para cada tipo de Dojo.
 
-_Pode ser verificado no commit: COLOCAR HEAD..._
-
-
-_Controller onde DojoFactory é chamado:_
-
-_<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbE5RdVB4R2tMcmM"  width="400" ></a>_
-
-_Classe abstrata (DojoCreator) em que o template é definido:_
-
-_<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbWdDY0pVU0F4UUE"  width="300" ></a>_
+Pode ser verificado no commit: COLOCAR HEAD...
 
 
-_Classe concreta (KataCreator):_
+Controller onde DojoFactory é chamado:
 
-_<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKaFNjYmRuNUY3YUU"  width="300" ></a>_
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbE5RdVB4R2tMcmM"  width="400" ></a>
+
+Classe abstrata (DojoCreator) em que o template é definido:
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKbWdDY0pVU0F4UUE"  width="300" ></a>
 
 
-_Classe concreta (RandoriCreator):_
+Classe concreta (KataCreator):
 
-_<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU"  width="300" ></a>_
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKaFNjYmRuNUY3YUU"  width="300" ></a>
+
+
+Classe concreta (RandoriCreator):
+
+<a href=""><img src="https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKN1dpbWdQVGRmREU"  width="300" ></a>
 
 
 
