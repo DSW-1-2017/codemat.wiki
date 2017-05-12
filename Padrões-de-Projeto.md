@@ -133,3 +133,5 @@ Esse padrão foi removido do projeto DEVIDO a...
 ### 1. Creator
 ### 2. High Coesion
 ### 3. Controller
+
+<span style="color:blue">some *This is Blue italic.* text</span>
