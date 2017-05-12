@@ -30,7 +30,7 @@ Pensamos inicialmente que todos os tipos de Dojo teriam alguns atributos (e rela
 ### Adaptações para Ruby on Rails
 
 Diagrama da Implementação:
-![Template Method Implementation](https://lh5.googleusercontent.com/lU80bek3TSi0zlgpbUlwJ_zKVx9LJByNlM-dHgjIbq_OlA5eUd3GwtgfaSwgfewumktFx9Kq-YO01jM=w2270-h1464-rw)
+![Template Method Implementation](https://drive.google.com/uc?export=view&id=0B8jEDVP6IcfKekpaaU42ZGRWZEk)
 
 Código da Implementação:
 
