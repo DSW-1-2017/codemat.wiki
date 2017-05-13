@@ -162,8 +162,6 @@ Classe concreta (RandoriCreator):
 
 O Criador é um padrão que define quem tem a responsabilidade de criar uma nova instância de uma classe
 
-Além de que o rails tem um arquivo 
-
 ### 2. Alta coesão e Baixo acoplamento
 
 São dois padrões sempre buscado no desenvolvimento do projeto, alta coesão é criar classes com comportamentos bem definidos e especificos, e o baixo acoplamento é a descentralização de certas atividades
