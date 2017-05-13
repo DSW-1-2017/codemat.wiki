@@ -156,7 +156,30 @@ Classe concreta (RandoriCreator):
 
 [[images/my_observer_pattern.png]]
 
-## Padrões Grasp
-### 1. Creator
-### 2. High Coesion
+## Padrões Grasps aplicados
+
+### 1. Criador
+
+O Criador é um padrão que define quem tem a responsabilidade de criar uma nova instância de uma classe
+
+Além de que o rails tem um arquivo 
+
+### 2. Alta coesão e Baixo acoplamento
+
+São dois padrões sempre buscado no desenvolvimento do projeto, alta coesão é criar classes com comportamentos bem definidos e especificos, e o baixo acoplamento é a descentralização de certas atividades
+
 ### 3. Controller
+
+Controlador é um objeto dentro do sistema que manipula parâmetros de entrada e delegar trabalho para outros.
+
+Isso é o "C" no "MVC". No Rails, temos nossos controladores, que tratam de solicitações de entrada. Mas, de acordo com GRASP, eles devem atender a alguns requisitos:
+
+* O controlador deve delegar o trabalho que precisa ser feito para outros objetos
+* Ele só coordena ou controla a atividade
+* Ele não deve fazer muito trabalho em si
+
+Assim, é um padrão que o rails tem.
+
+#### Polimorfismo
+
+Esse é um princípio de OO bem como um padrão GRASP muito relevante, sendo base para os padrões GoFs comportamentais como o observer.
