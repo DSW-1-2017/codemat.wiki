@@ -1,5 +1,5 @@
 ## Proposta do projeto
-[[images/codemat-logo.jpg]]
+<a href="Decorator UML"><img src="images/codemat-logo.jpg"  width="400" ></a>
 Codemat permite reunir pessoas interessadas em criar Coding Dojos para compartilhar seu conhecimento em determinada tecnologia e interessados em aprender utilizando as técnicas Randori e Kata de Dojo.
 
 ## Equipe do projeto
