@@ -1,5 +1,7 @@
 ## Codemat
-<a href="Decorator UML"><img src="https://raw.githubusercontent.com/wiki/DSW-1-2017/codemat/images/codemat-logo.jpg"  width="200" style="text-align:center"></a>
+<p align="center">
+  <a href="Decorator UML"><img src="https://raw.githubusercontent.com/wiki/DSW-1-2017/codemat/images/codemat-logo.jpg"  width="200"></a>
+</p>
 
 Codemat permite reunir pessoas interessadas em criar Coding Dojos para compartilhar seu conhecimento em determinada tecnologia e interessados em aprender utilizando as técnicas Randori e Kata de Dojo.
 
