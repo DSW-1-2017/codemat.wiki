@@ -178,6 +178,6 @@ Isso é o "C" no "MVC". No Rails, temos nossos controladores, que tratam de soli
 
 Assim, é um padrão que o rails tem.
 
-#### Polimorfismo
+### 4. Polimorfismo
 
 Esse é um princípio de OO bem como um padrão GRASP muito relevante, sendo base para os padrões GoFs comportamentais como o observer.
