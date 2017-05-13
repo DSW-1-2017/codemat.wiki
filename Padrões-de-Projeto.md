@@ -205,3 +205,9 @@ Esse padrão está relacionado ao fato de entregamos uma responsabilidade a ser 
 Porém, este não deve entrar em conflito com o padrão de Alta Coesão, ou seja, produzir classes exageradamente grandes, com muitas informações.
 
 Ao longo do software, inconscientemente, aplicamos esse padrão, ao criar classes que contém as informações necessárias para realizar operações relacionadas a elas.
+
+### 8. Especialista na informação
+
+Nesse padrão, inventamos uma nova classe, que poderia não existir no domínio do sistema, a fim de, normalmente, aumentar a coesão. É interessante utilizar invenção pura quando o comportamento desejado não pertence a nenhuma outra classe. 
+
+O Factory Method (GOF utilizado) é um tipo de invensão pura, assim como o uso de Controllers e de plugins.
