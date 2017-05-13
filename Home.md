@@ -1,4 +1,5 @@
 ## Proposta do projeto
+[[images/codemat-logo.jpg]]
 Codemat permite reunir pessoas interessadas em criar Coding Dojos para compartilhar seu conhecimento em determinada tecnologia e interessados em aprender utilizando as técnicas Randori e Kata de Dojo.
 
 ## Equipe do projeto
