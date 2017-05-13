@@ -160,7 +160,9 @@ Classe concreta (RandoriCreator):
 
 ### 1. Criador
 
-O Criador é um padrão que define quem tem a responsabilidade de criar uma nova instância de uma classe
+O Criador é um padrão que define quem tem a responsabilidade de criar uma nova instância de uma classe.
+
+Ao longo do projeto como um todo tentamos aplicar esse padrão, definindo qual a classe mais recomendada para criar determinada instância.
 
 ### 2. Alta coesão e Baixo acoplamento
 
