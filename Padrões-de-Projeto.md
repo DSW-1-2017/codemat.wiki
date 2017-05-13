@@ -166,6 +166,8 @@ O Criador é um padrão que define quem tem a responsabilidade de criar uma nova
 
 São dois padrões sempre buscado no desenvolvimento do projeto, alta coesão é criar classes com comportamentos bem definidos e especificos, e o baixo acoplamento é a descentralização de certas atividades
 
+Tentamos aplicar esse padrão ao longo do projeto como um todo.
+
 ### 3. Controller
 
 Controlador é um objeto dentro do sistema que manipula parâmetros de entrada e delegar trabalho para outros.
@@ -180,4 +182,19 @@ Assim, é um padrão que o rails tem.
 
 ### 4. Polimorfismo
 
-Esse é um princípio de OO bem como um padrão GRASP muito relevante, sendo base para os padrões GoFs comportamentais como o observer.
+Esse é um princípio de OO bem como um padrão GRASP muito relevante. Ele possibilita definirmos diferentes comportamentos baseado no tipo do elemento no qual esse padrão foi aplicado
+
+Foi utilizado em diversos locais do software, um bom exemplo é que ele serviu como base para os padrões GoFs comportamentais como o observer.
+
+### 5. Variação protegida
+
+Esse princípio está relacionado a proteger objetos, sistemas e subsitemas para que as variações ou instabilidades nesses elementos não tenham um impacto indesejável nos demais.
+
+É utilizado de diversas formas na aplicação. Alguns exemplos são, utilização de atributos e métodos privados ou protegidos e a utilização de classes abstratas ( forçando as classes filhas, implementarem seus métodos abstratos).
+
+
+### 6. Indireção
+
+Esse princípio prega a criação de uma entidade intermediária a fim de diminuir o acoplamento entre outras duas.
+
+Um simples exemplo da aplicação desse padrão foi a utilização da arquitetura MVC. Ao utilizá-la, automaticamente estamos aplicando a indireção, visto que criamos uma classe intermediária (controller) que realiza a comunicação entre as models e as views.
