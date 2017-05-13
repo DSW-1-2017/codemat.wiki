@@ -156,8 +156,6 @@ Classe concreta (RandoriCreator):
 
 [[images/my_observer_pattern.png]]
 
-#### 4.3 Observer x PubSub
-
 ## Padrões Grasp
 ### 1. Creator
 ### 2. High Coesion
