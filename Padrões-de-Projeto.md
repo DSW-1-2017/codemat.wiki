@@ -198,3 +198,10 @@ Esse princípio está relacionado a proteger objetos, sistemas e subsitemas para
 Esse princípio prega a criação de uma entidade intermediária a fim de diminuir o acoplamento entre outras duas.
 
 Um simples exemplo da aplicação desse padrão foi a utilização da arquitetura MVC. Ao utilizá-la, automaticamente estamos aplicando a indireção, visto que criamos uma classe intermediária (controller) que realiza a comunicação entre as models e as views.
+
+### 7. Especialista na informação
+
+Esse padrão está relacionado ao fato de entregamos uma responsabilidade a ser realizada para a classe que tem informação suficiente para realizá-la.
+Porém, este não deve entrar em conflito com o padrão de Alta Coesão, ou seja, produzir classes exageradamente grandes, com muitas informações.
+
+Ao longo do software, inconscientemente, aplicamos esse padrão, ao criar classes que contém as informações necessárias para realizar operações relacionadas a elas.
